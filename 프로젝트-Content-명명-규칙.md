@@ -96,6 +96,7 @@
 ## Area(Level 공통)
 
 | Area 01 | Area 02 | Area 03 |
+|---------|---------|---------|
 | Area 04 | Area 05 | Area 06 |
 | Area 07 | Area 08 | Area 09 |
 

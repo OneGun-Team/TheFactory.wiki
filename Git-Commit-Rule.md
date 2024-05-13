@@ -10,8 +10,7 @@ gitmoji를 활용해서 커밋 멘트와 쉽게 표기하는 방법을 설명하
 # Commit 메시지 구조
 
 커밋 메시지는 기본적으로 **제목, 본문, 꼬리말** 세 가지 파트로 나누며, 각 파트는 빈 줄로 구분합니다.
-<pre><code>
-type: subject
+<pre><code>type: subject
 body
 footer
 </code></pre>

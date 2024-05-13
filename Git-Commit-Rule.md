@@ -64,13 +64,15 @@ Ref: #456
 Related to: #48, #45
 
 ## Commit 예시
-Feat: "회원 가입 기능 구현"
+<div style="border: 1px solid #ccc; padding: 10px; margin-bottom: 10px;">
 
-SMS, 이메일 중복확인 API 개발
+**Feat**: "회원 가입 기능 구현"<br>
+SMS, 이메일 중복확인 API 개발<br><br>
+**Resolves**: #123<br>
+**Ref**: #456<br>
+**Related to**: #48, #45
 
-Resolves: #123
-Ref: #456
-Related to: #48, #45
+</div>
 
 # gitmoji
 

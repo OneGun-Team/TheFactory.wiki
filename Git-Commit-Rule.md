@@ -19,25 +19,21 @@ footer
 타입은 태그와 제목으로 구성되며, 태그는 영어로 작성하고 첫 문자는 대문자입니다.
 
 태그: 제목 형태이며, `:` 뒤에만 공백이 있습니다.
-<pre><code>
-- **Feat**: 새로운 기능 추가
-- **Fix**: 버그 수정
-- **Docs**: 문서 수정
-- **Style**: 코드 포맷팅, 세미콜론 누락, 코드 변경이 없는 경우
-- **Refactor**: 코드 리팩토링
-- **Test**: 테스트 코드, 리팩토링 테스트 코드 추가
-- **Chore**: 빌드 업무 수정, 패키지 매니저 수정
-</code></pre>
+<pre><code>- Feat: 새로운 기능 추가
+- Fix: 버그 수정
+- Docs: 문서 수정
+- Style: 코드 포맷팅, 세미콜론 누락, 코드 변경이 없는 경우
+- Refactor: 코드 리팩토링
+- Test: 테스트 코드, 리팩토링 테스트 코드 추가
+- Chore: 빌드 업무 수정, 패키지 매니저 수정</code></pre>
 ## Subject
 
 제목은 최대 50글자를 넘지 않으며, 마침표 및 특수기호는 사용하지 않습니다. 영문으로 표기할 경우 동사(원형)를 가장 앞에 두고, 첫 글자는 대문자로 표기합니다. 제목은 개조식 구문으로 작성합니다.
 
 예시:
-<pre><code>
 - **Fixed** -> **Fix**
 - **Added** -> **Add**
 - **Modified** -> **Modify**
-</code></pre>
 ## Body
 
 본문은 다음의 규칙을 지킨다:
@@ -56,30 +52,19 @@ footer
 - **Related to**: 해당 커밋과 관련된 이슈 번호 (아직 해결되지 않은 경우)
 
 예시:
-<pre>
-<code>
-Resolves: #123
+<pre><code>Resolves: #123
 Ref: #456
-Related to: #48, #45
-</code>
-</pre>
+Related to: #48, #45</code></pre>
 
 ## Commit 예시
-<pre>
-<code>
-Feat: "회원 가입 기능 구현"
-</code>
-</pre>
+<pre><code>Feat: "회원 가입 기능 구현"
+</code></pre>
 
 SMS, 이메일 중복확인 API 개발
 
-<pre>
-<code>
-Resolves: #123
+<pre><code>Resolves: #123
 Ref: #456
-Related to: #48, #45
-</code>
-</pre>
+Related to: #48, #45</code></pre>
 
 # gitmoji
 

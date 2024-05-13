@@ -104,3 +104,25 @@ Related to: #48, #45</code></pre>
 | 🗃 | `:card_file_box:` | 데이터베이스 관련 수정 | Perform database related changes. |
 | 🔊 | `:loud_sound:` | 로그 추가/수정 | Add or update logs. |
 | 🙈 | `:see_no_evil:` | .gitignore 추가/수정 | Add or update
+
+# 최종 예시
+<pre><code>✨ Feat: 회원 가입 기능 구현
+
+사용자 인터페이스 및 서버 사이드 로직을 추가하여 새로운 회원 가입 기능을 구현했습니다.
+이 기능은 사용자가 웹사이트에 새로 등록할 수 있게 해 주며, 데이터 유효성 검사와 오류 처리 기능을 포함합니다.
+
+Resolves: #123</code></pre>
+
+<pre><code>🚑 Fix: 로그인 처리 오류 수정
+
+이메일 필드가 비어 있는 경우에도 로그인이 허용되는 문제를 해결했습니다.
+입력 검증 로직을 추가하여 빈 필드에서는 로그인을 거부하도록 변경했습니다.
+
+Fixes: #456</code></pre>
+
+<pre><code>📚 Docs: API 문서 업데이트
+
+새로 추가된 회원 가입 API의 매개변수와 예제 요청에 대한 설명을 문서에 추가하였습니다.
+이 변경을 통해 개발자가 API를 더 쉽게 이해하고 사용할 수 있도록 돕습니다.
+
+Related to: #789</code></pre>

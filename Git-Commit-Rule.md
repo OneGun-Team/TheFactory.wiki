@@ -15,9 +15,7 @@ gitmoji를 활용해서 커밋 멘트와 쉽게 표기하는 방법을 설명하
 <pre>
 <code>
 type: subject
-
 body
-
 footer
 </code>
 </pre>
@@ -41,9 +39,11 @@ footer
 제목은 최대 50글자를 넘지 않으며, 마침표 및 특수기호는 사용하지 않습니다. 영문으로 표기할 경우 동사(원형)를 가장 앞에 두고, 첫 글자는 대문자로 표기합니다. 제목은 개조식 구문으로 작성합니다.
 
 예시:
+<pre><code>
 - **Fixed** -> **Fix**
 - **Added** -> **Add**
 - **Modified** -> **Modify**
+</code></pre>
 
 ## Body
 
@@ -63,19 +63,24 @@ footer
 - **Related to**: 해당 커밋과 관련된 이슈 번호 (아직 해결되지 않은 경우)
 
 예시:
-
+<pre><code>
 Resolves: #123
 Ref: #456
 Related to: #48, #45
+</code></pre>
 
 ## Commit 예시
+<pre><code>
 Feat: "회원 가입 기능 구현"
+</code></pre>
 
 SMS, 이메일 중복확인 API 개발
 
+<pre><code>
 Resolves: #123
 Ref: #456
 Related to: #48, #45
+</code></pre>
 
 # gitmoji
 
